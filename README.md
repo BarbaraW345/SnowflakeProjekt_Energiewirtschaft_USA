@@ -1,0 +1,1 @@
+# SnowflakeProjekt_Energiewirtschaft_USA
