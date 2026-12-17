@@ -1,3 +1,102 @@
-# SnowflakeProjekt_Energiewirtschaft_USA
+# Snowflake-Projekt Energiewirtschaft USA 2025
 
-Hier wird mein Snowflake-Projekt versioniert.
+## Projektbeschreibung
+
+Wie ist der US-amerikanische Stromsektor im Jahr 2025 aufgestellt? Welche Energieträger prägen die Stromerzeugung, wie verteilt sich die installierte Erzeugungsleistung und welche Kundengruppen weisen den höchsten Stromabsatz auf?
+
+In diesem Projekt analysiere ich den US-amerikanischen Strommarkt auf Basis offizieller Daten der **U.S. Energy Information Administration (EIA)** für das Jahr 2025.
+
+Ziel ist es, einen Überblick über die Struktur des US-amerikanischen Strommarktes zu gewinnen und aus umfangreichen Rohdaten eine strukturierte Datengrundlage für verschiedene wirtschaftliche und energiewirtschaftliche Analysen zu schaffen.
+
+
+## Technologien
+
+- **Snowflake** – Cloud Data Warehouse
+- **SQL** – Datenaufbereitung, Transformation und Analyse
+- **dbt** – Datenmodellierung und Qualitätssicherung
+- **Python** – Datenvorbereitung
+- **Git & GitHub** – Versionsverwaltung
+
+
+## Datenquellen
+
+Verwendet werden drei Datensätze der U.S. Energy Information Administration:
+
+- **EIA-860:** Kraftwerke, Generatoren und installierte Erzeugungskapazitäten
+- **EIA-923:** Stromerzeugung und Brennstoffdaten
+- **EIA-861:** Stromabsatz und Kundengruppen
+
+Die Analyse beschränkt sich auf das Datenjahr 2025 und umfasst die 50 US-Bundesstaaten sowie Washington, D.C.
+
+
+## Vorgehensweise
+
+Das Projekt wurde in mehreren Schritten umgesetzt:
+
+1. **Datenbeschaffung und Vorbereitung:** Herunterladen, Prüfen und Aufbereiten der EIA-Rohdaten.
+2. **Datenimport:** Laden der ausgewählten Datensätze in Snowflake.
+3. **Explorative Datenanalyse:** Untersuchung von Datenstrukturen, fehlenden Werten, Duplikaten und Datenbeziehungen.
+4. **Datenmodellierung mit dbt:** Aufbau von Staging-, Intermediate- und Mart-Modellen.
+5. **Qualitätssicherung:** Einsatz von dbt-Tests und Snapshots.
+6. **Analyse und Visualisierung:** Auswertung der aufbereiteten Daten in Snowflake Notebooks.
+
+
+## Datenmodell
+
+Für die analytische Auswertung wurden drei zentrale Faktenmodelle erstellt:
+
+| Faktenmodell | Inhalt |
+|---|---|
+| `FCT_MONTHLY_GENERATION` | Monatliche Stromerzeugung nach Kraftwerk und Energieträger |
+| `FCT_INSTALLED_CAPACITY` | Installierte Erzeugungsleistung nach Bundesstaat und Technologie |
+| `FCT_ELECTRICITY_SALES` | Stromabsatz nach Versorgungsunternehmen und Kundengruppe |
+
+Ergänzend werden Seed-Tabellen für Energieträger, Anlagentechnologien und US-Bundesstaaten als Referenzdaten verwendet.
+
+
+## Analysefragen
+
+
+### 1. Stromerzeugung (Electricity Generation)
+
+- Wie verteilt sich die Stromerzeugung auf die verschiedenen Energieträger?
+- Wie hoch ist der Anteil erneuerbarer Energien?
+- Wie entwickelt sich die Stromerzeugung im Jahresverlauf?
+
+
+### 2. Installierte Leistung (Installed Capacity)
+
+- Welche Technologien verfügen über die höchste installierte Leistung?
+- In welchen Bundesstaaten ist besonders viel Erzeugungskapazität vorhanden?
+- Wo ist der Anteil erneuerbarer Energien an der installierten Leistung besonders hoch?
+
+
+### 3. Stromabsatz (Electricity Sales)
+
+- Wie verteilt sich der Stromabsatz auf Privathaushalte, Gewerbe, Industrie und Verkehr?
+- Welche Kundengruppen weisen den höchsten Stromabsatz auf?
+
+
+## Zentrale Erkenntnisse
+
+- **Erdgas prägt die Stromerzeugung:** Erdgas ist mit rund 1,8 Milliarden MWh der mit Abstand wichtigste Energieträger. Zusammen mit Kohle entfällt ein erheblicher Teil der Stromerzeugung auf fossile Energieträger. Auch Kernenergie bleibt mit rund 785 Millionen MWh ein wichtiger Bestandteil des Strommixes.
+
+- **Erneuerbare Energien gewinnen an Bedeutung:** Wind- und Solarenergie sind die wichtigsten erneuerbaren Stromquellen in der Analyse. Zusammen mit Wasserkraft und weiteren erneuerbaren Energieträgern erreichen sie einen Anteil von rund 23,9 % an der ausgewerteten Stromerzeugung.
+
+- **Die installierte Leistung zeigt den Wandel und die bestehende Struktur:** Erdgas- und Kohlekraftwerke stellen weiterhin einen großen Teil der installierten Leistung. Gleichzeitig verfügen Wind- und Solaranlagen bereits über erhebliche Kapazitäten.
+
+- **Private Haushalte sind die größte Stromkundengruppe:** In der Auswertung entfallen rund 41,9 % des Stromabsatzes auf private Haushalte, 34,8 % auf gewerbliche Kunden und 23,2 % auf die Industrie. Der Verkehrssektor hat bislang nur einen sehr geringen Anteil.
+
+
+## Was ich aus dem Projekt mitnehme
+
+Von der Aufbereitung der Rohdaten über die Modellierung mit dbt bis zur Analyse in Snowflake habe ich eine vollständige Datenpipeline aufgebaut.
+
+Dabei konnte ich insbesondere meine Kenntnisse in SQL, Datenmodellierung, Datenqualität und analytischer Auswertung praktisch vertiefen.
+
+**Projektziel:** Aufbau einer nachvollziehbaren Datenpipeline vom Rohdatensatz bis zur analytischen Auswertung – mit Fokus auf Datenqualität, verständliche Modellierung und aussagekräftige Ergebnisse.
+
+---
+
+**Datenquelle:** [U.S. Energy Information Administration (EIA)](https://www.eia.gov/)
+
