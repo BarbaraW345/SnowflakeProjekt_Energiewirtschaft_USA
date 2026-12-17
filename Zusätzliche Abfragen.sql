@@ -1,0 +1,9 @@
+-- Welche zehn US-Bundesstaaten verfügen über die höchste installierte Stromerzeugungsleistung?
+
+SELECT
+    STATE,
+    SUM(INSTALLED_CAPACITY_MW) AS TOTAL_CAPACITY_MW
+FROM ENERGY.PUBLIC.FCT_INSTALLED_CAPACITY
+GROUP BY STATE
+ORDER BY TOTAL_CAPACITY_MW DESC
+LIMIT 10;

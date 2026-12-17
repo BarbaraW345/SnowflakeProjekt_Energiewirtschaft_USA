@@ -6,7 +6,7 @@ Wie ist der US-amerikanische Stromsektor im Jahr 2025 aufgestellt? Welche Energi
 
 In diesem Projekt analysiere ich den US-amerikanischen Strommarkt auf Basis offizieller Daten der **U.S. Energy Information Administration (EIA)** für das Jahr 2025.
 
-Ziel ist es, einen Überblick über die Struktur des US-amerikanischen Strommarktes zu gewinnen und aus umfangreichen Rohdaten eine strukturierte Datengrundlage für verschiedene wirtschaftliche und energiewirtschaftliche Analysen zu schaffen.
+Ziel ist es, einen Überblick über die Struktur des US-amerikanischen Strommarktes zu gewinnen und aus umfangreichen Rohdaten eine strukturierte Datengrundlage für verschiedene energiewirtschaftliche Analysen zu schaffen.
 
 
 ## Technologien
@@ -76,16 +76,16 @@ Ergänzend werden Seed-Tabellen für Energieträger, Anlagentechnologien und US-
 - Wie verteilt sich der Stromabsatz auf Privathaushalte, Gewerbe, Industrie und Verkehr?
 - Welche Kundengruppen weisen den höchsten Stromabsatz auf?
 
-
 ## Zentrale Erkenntnisse
 
-- **Erdgas prägt die Stromerzeugung:** Erdgas ist mit rund 1,8 Milliarden MWh der mit Abstand wichtigste Energieträger. Zusammen mit Kohle entfällt ein erheblicher Teil der Stromerzeugung auf fossile Energieträger. Auch Kernenergie bleibt mit rund 785 Millionen MWh ein wichtiger Bestandteil des Strommixes.
+- **Erdgas prägt die Stromerzeugung:** Erdgas ist mit rund 1,8 Milliarden MWh der mit Abstand wichtigste Energieträger. Kernenergie und Kohle folgen mit deutlichem Abstand.
 
-- **Erneuerbare Energien gewinnen an Bedeutung:** Wind- und Solarenergie sind die wichtigsten erneuerbaren Stromquellen in der Analyse. Zusammen mit Wasserkraft und weiteren erneuerbaren Energieträgern erreichen sie einen Anteil von rund 23,9 % an der ausgewerteten Stromerzeugung.
+- **Erneuerbare Energien erreichen rund 24 %:** Wind- und Solarenergie sind die wichtigsten erneuerbaren Stromquellen in unserer Auswertung. Zusammen mit Wasserkraft und weiteren erneuerbaren Energieträgern erreichen sie einen Anteil von 23,98 %.
 
-- **Die installierte Leistung zeigt den Wandel und die bestehende Struktur:** Erdgas- und Kohlekraftwerke stellen weiterhin einen großen Teil der installierten Leistung. Gleichzeitig verfügen Wind- und Solaranlagen bereits über erhebliche Kapazitäten.
+- **Die installierte Leistung zeigt eine vielfältige Erzeugungsstruktur:** Erdgas- und Kohlekraftwerke stellen einen großen Teil der installierten Leistung. Gleichzeitig verfügen Wind- und Solaranlagen bereits über erhebliche Erzeugungsleistungen.
 
-- **Private Haushalte sind die größte Stromkundengruppe:** In der Auswertung entfallen rund 41,9 % des Stromabsatzes auf private Haushalte, 34,8 % auf gewerbliche Kunden und 23,2 % auf die Industrie. Der Verkehrssektor hat bislang nur einen sehr geringen Anteil.
+- **Private Haushalte sind die größte Kundengruppe:** In der betrachteten Auswertung gebündelter Stromlieferungen entfallen rund 1.268 Mio. MWh Stromabsatz auf private Haushalte, rund 1.052 Mio. MWh auf Gewerbe und Dienstleistungen sowie rund 702 Mio. MWh auf die Industrie.
+
 
 
 ## Was ich aus dem Projekt mitnehme
