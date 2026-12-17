@@ -90,7 +90,7 @@ Ergänzend werden Seed-Tabellen für Energieträger, Anlagentechnologien und US-
 
 ### Stromerzeugung nach Energieträger
 
-<img width="2187" height="360" alt="image" src="https://github.com/user-attachments/assets/a76abf6e-2bc4-4cf3-aca2-91f8aef7eb0d" />
+<img width="1793" height="373" alt="image" src="https://github.com/user-attachments/assets/d68c32d5-6e4c-4c2a-8fba-0afc7aa6c9d1" />
 
 ### Monatliche Stromerzeugung
 
