@@ -1,0 +1,13 @@
+version: 2
+
+snapshots:
+  - name: plant_snapshot
+    relation: source('energy_raw', 'eia860_plant')
+    config:
+      unique_key: PLANT_ID
+      strategy: check
+      check_cols:
+        - PLANT_NAME
+        - STATE
+        - NERC_REGION
+        - IS_ENERGY_STORAGE

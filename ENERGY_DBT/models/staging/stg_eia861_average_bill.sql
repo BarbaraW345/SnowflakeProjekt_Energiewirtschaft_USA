@@ -1,0 +1,8 @@
+SELECT
+    STATE,
+    NUMBER_OF_CUSTOMERS,
+    AVG_MONTHLY_CONSUMPTION_KWH,
+    AVG_PRICE_CENTS_KWH,
+    AVG_MONTHLY_BILL_USD
+
+FROM {{ source('energy_raw', 'eia861_average_bill') }}

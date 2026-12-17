@@ -1,0 +1,63 @@
+-- Tabellen vorbereiten
+
+USE WAREHOUSE ENERGY_WH;
+USE DATABASE ENERGY;
+USE SCHEMA RAW;
+
+-- um infer_schema nutzen zu können, dürfen wir die Kopfzeile nicht überspringen
+-- zweites File Format erstellen
+
+CREATE FILE FORMAT IF NOT EXISTS FF_ENERGY_HEADER
+    TYPE = CSV
+    FIELD_DELIMITER = ','
+    PARSE_HEADER = TRUE
+    FIELD_OPTIONALLY_ENCLOSED_BY = '"'
+    EMPTY_FIELD_AS_NULL = TRUE
+    NULL_IF = ('', 'NULL', 'null')
+    ENCODING = 'UTF8';
+
+-- Tabellenschema ableiten mit infer schema
+SELECT *
+FROM TABLE(
+    INFER_SCHEMA(
+        LOCATION => '@ENERGY.RAW.ENERGY_STAGE/eia860_utility.csv',
+        FILE_FORMAT => 'ENERGY.RAW.FF_ENERGY_HEADER'
+    )
+);
+
+-- erste Tabelle erstellen
+-- Tabellenformat festlegen
+CREATE TABLE IF NOT EXISTS ENERGY.RAW.EIA860_UTILITY (
+    UTILITY_ID NUMBER(5,0),
+    UTILITY_NAME VARCHAR,
+    STREET_ADDRESS VARCHAR,
+    CITY VARCHAR,
+    STATE VARCHAR,
+    ZIP_CODE VARCHAR,
+    IS_PLANT_OWNER BOOLEAN,
+    IS_PLANT_OPERATOR BOOLEAN,
+    IS_ASSET_MANAGER BOOLEAN,
+    HAS_OTHER_PLANT_RELATIONSHIP BOOLEAN,
+    ENTITY_TYPE VARCHAR
+);
+
+-- Daten einfügen
+-- bei diesem Befehl muss die Reihenfolge der Spalten exakt übereinstimmen
+COPY INTO ENERGY.RAW.EIA860_UTILITY
+FROM @ENERGY.RAW.ENERGY_STAGE/eia860_utility.csv
+FILE_FORMAT = (
+    TYPE = CSV
+    FIELD_DELIMITER = ','
+    SKIP_HEADER = 1
+    FIELD_OPTIONALLY_ENCLOSED_BY = '"'
+    EMPTY_FIELD_AS_NULL = TRUE
+)
+ON_ERROR = 'ABORT_STATEMENT';
+
+-- Datenload überprüfen
+SELECT COUNT(*)
+FROM ENERGY.RAW.EIA860_UTILITY;
+
+SELECT *
+FROM ENERGY.RAW.EIA860_UTILITY
+LIMIT 10;

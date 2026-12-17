@@ -1,0 +1,19 @@
+MER_FUEL_TYPE,MER_FUEL_TYPE_DESCRIPTION,MER_FUEL_TYPE_DESCRIPTION_DE
+SUN,Solar PV and thermal,Solarenergie (Photovoltaik und Solarthermie)
+COL,Coal,Kohle
+DFO,Distillate Petroleum,Destillierte Erdölprodukte
+GEO,Geothermal,Geothermie
+HPS,Hydroelectric Pumped Storage,Wasserkraft-Pumpspeicher
+HYC,Hydroelectric Conventional,Konventionelle Wasserkraft
+MLG,Biogenic Municipal Solid Waste and Landfill Gas,Biogener Siedlungsabfall und Deponiegas
+NG,Natural Gas,Erdgas
+NUC,Nuclear,Kernenergie
+OOG,Other Gases,Sonstige Gase
+ORW,Other Renewables,Sonstige erneuerbare Energieträger
+OTH,Other (including Nonbiogenic Municipal Solid Waste),Sonstige (einschließlich nicht-biogener Siedlungsabfälle)
+PC,Petroleum Coke,Petrolkoks
+RFO,Residual Petroleum,Rückstandsöle
+WND,Wind,Windenergie
+WOC,Waste Coal,Kohleabfälle
+WOO,Waste Oil,Altöl
+WWW,Wood and Wood Waste,Holz und Holzabfälle

@@ -1,0 +1,12 @@
+SELECT
+    PLANT_ID,
+    PLANT_NAME,
+    UTILITY_ID,
+    STATE,
+    CITY,
+    COUNTY,
+    LATITUDE,
+    LONGITUDE,
+    NERC_REGION,
+    IS_ENERGY_STORAGE
+FROM {{ ref('stg_eia860_plant') }}

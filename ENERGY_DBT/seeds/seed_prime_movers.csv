@@ -1,0 +1,23 @@
+PRIME_MOVER_CODE,PRIME_MOVER_EN,PRIME_MOVER_DE
+BA,Energy Storage - Battery,Batteriespeicher
+BT,Binary Cycle Turbine,Binärkreisturbine
+CA,Combined Cycle - Steam Part,Dampfturbinen-Teil eines GuD-Kraftwerks
+CE,Energy Storage - Compressed Air,Druckluftspeicher
+CP,Energy Storage - Concentrated Solar Power,Speicher für solarthermische Kraftwerke
+CS,Combined Cycle - Single Shaft,GuD-Anlage mit gemeinsamer Welle
+CT,Combined Cycle - Combustion Turbine Part,Gasturbinen-Teil eines GuD-Kraftwerks
+ES,Energy Storage - Other,Sonstiger Energiespeicher
+FC,Fuel Cell,Brennstoffzelle
+FW,Energy Storage - Flywheel,Schwungradspeicher
+GT,Combustion Gas Turbine,Gasturbine
+HA,Hydrokinetic - Axial Flow Turbine,Strömungsturbine mit axialer Durchströmung
+HB,Hydrokinetic - Wave Buoy,Wellenenergiewandler (Boje)
+HK,Hydrokinetic - Other,Sonstige Meeresströmungs- bzw. Wellenenergieanlage
+HY,Hydroelectric Turbine,Wasserkraftturbine
+IC,Internal Combustion Engine,Verbrennungsmotor
+OT,Other,Sonstiger Antrieb
+PS,Energy Storage - Reversible Hydraulic Turbine (Pumped Storage),Pumpspeicherturbine
+PV,Photovoltaic,Photovoltaik
+ST,Steam Turbine,Dampfturbine
+WT,Wind Turbine - Onshore,Windkraftanlage (Onshore)
+WS,Wind Turbine - Offshore,Windkraftanlage (Offshore)

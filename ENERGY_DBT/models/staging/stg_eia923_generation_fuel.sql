@@ -1,0 +1,22 @@
+SELECT
+    PLANT_ID,
+    NULLIF(NUCLEAR_UNIT_ID, 0) AS NUCLEAR_UNIT_ID,
+    PLANT_NAME,
+    STATE,
+    PRIME_MOVER,
+    REPORTED_FUEL_TYPE,
+    MER_FUEL_TYPE,
+    YEAR,
+    NETGEN_JAN,
+    NETGEN_FEB,
+    NETGEN_MAR,
+    NETGEN_APR,
+    NETGEN_MAY,
+    NETGEN_JUN,
+    NETGEN_JUL,
+    NETGEN_AUG,
+    NETGEN_SEP,
+    NETGEN_OCT,
+    NETGEN_NOV,
+    NETGEN_DEC
+FROM {{ source('energy_raw', 'eia923_generation_fuel') }}

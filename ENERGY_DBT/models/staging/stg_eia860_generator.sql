@@ -1,0 +1,14 @@
+SELECT
+    PLANT_ID,
+    GENERATOR_ID,
+    STATE,
+    TECHNOLOGY,
+    PRIME_MOVER,
+    NAMEPLATE_CAPACITY_MW,
+    SUMMER_CAPACITY_MW,
+    WINTER_CAPACITY_MW,
+    STATUS,
+    OPERATING_YEAR,
+    ENERGY_SOURCE_1
+
+FROM {{ source('energy_raw', 'eia860_generator') }}

@@ -1,0 +1,17 @@
+
+version: 2
+
+sources:
+  - name: energy_raw
+    database: ENERGY
+    schema: RAW
+    tables:
+      - name: eia860_utility
+      - name: eia860_plant
+      - name: eia860_generator
+      - name: eia923_generation_fuel
+      - name: eia923_generator
+      - name: eia923_fuel_costs
+      - name: eia861_utility
+      - name: eia861_sales
+      - name: eia861_average_bill

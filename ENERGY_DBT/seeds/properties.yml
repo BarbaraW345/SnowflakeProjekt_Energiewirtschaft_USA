@@ -1,0 +1,34 @@
+version: 2
+
+seeds:
+  - name: seed_energy_sources
+    description: "Nachschlagetabelle der EIA-Energiequellencodes mit englischen und deutschen Bezeichnungen."
+    columns:
+      - name: ENERGY_SOURCE_CODE
+        data_tests:
+          - not_null
+
+      - name: ENERGY_SOURCE_DESCRIPTION
+        data_tests:
+          - not_null
+
+      - name: ENERGY_SOURCE_DESCRIPTION_DE
+        data_tests:
+          - not_null
+
+  - name: seed_prime_movers
+    description: "Nachschlagetabelle der EIA-Prime-Mover-Codes mit englischen und deutschen Bezeichnungen."
+    columns:
+      - name: PRIME_MOVER_CODE
+        data_tests:
+          - not_null
+          - unique
+
+      - name: PRIME_MOVER_EN
+        data_tests:
+          - not_null
+
+      - name: PRIME_MOVER_DE
+        data_tests:
+          - not_null
+

@@ -1,0 +1,9 @@
+SELECT
+    REPORTED_FUEL_TYPE,
+    MER_FUEL_TYPE,
+    COUNT(*) AS ANZAHL
+FROM {{ ref('dim_fuel_type') }}
+GROUP BY
+    REPORTED_FUEL_TYPE,
+    MER_FUEL_TYPE
+HAVING COUNT(*) > 1

@@ -1,0 +1,60 @@
+version: 2
+
+models:
+  - name: dim_plant
+    description: "Dimension mit Stammdaten der Kraftwerke."
+    columns:
+      - name: PLANT_ID
+        data_tests:
+          - not_null
+          - unique
+
+      - name: STATE
+        data_tests:
+          - not_null
+          
+  - name: dim_fuel_type
+    description: "Dimension zur Beschreibung und Zuordnung der EIA-Energiequellencodes."
+    columns:
+      - name: REPORTED_FUEL_TYPE
+        data_tests:
+          - not_null
+
+      - name: MER_FUEL_TYPE
+        data_tests:
+          - not_null
+
+    
+  - name: stg_eia860_generator
+    columns:
+      - name: ENERGY_SOURCE_1
+        data_tests:
+          - relationships:
+              to: ref('seed_energy_sources')
+              field: ENERGY_SOURCE_CODE
+
+  - name: fct_monthly_generation
+    description: "Faktentabelle mit der monatlichen Stromerzeugung."
+    columns:
+      - name: PLANT_ID
+        data_tests:
+          - relationships:
+              to: ref('dim_plant')
+              field: PLANT_ID
+
+      - name: PRIME_MOVER
+        data_tests:
+          - relationships:
+              to: ref('seed_prime_movers')
+              field: PRIME_MOVER_CODE
+
+      - name: MONTH
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+
+      - name: GENERATION_MWH
+        data_tests:
+          - not_null
+                

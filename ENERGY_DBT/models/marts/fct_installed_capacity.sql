@@ -1,0 +1,8 @@
+SELECT
+    STATE,
+    TECHNOLOGY,
+    ENERGY_SOURCE_1,
+    INSTALLED_CAPACITY_MW,
+    NUMBER_OF_GENERATORS,
+    GENERATORS_WITH_CAPACITY
+FROM {{ ref('int_installed_capacity') }}

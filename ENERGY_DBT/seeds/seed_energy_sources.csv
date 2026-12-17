@@ -1,0 +1,41 @@
+ENERGY_SOURCE_CODE,ENERGY_SOURCE_DESCRIPTION,ENERGY_SOURCE_DESCRIPTION_DE,ENERGY_SOURCE_GROUPING,ENERGY_SOURCE_GROUPING_DE,ENERGY_SOURCE_SUBGROUP,ENERGY_SOURCE_SUBGROUP_DE
+ANT,Anthracite Coal,Anthrazitkohle,Fossil Fuels,Fossile Energieträger,Coal,Kohle
+BIT,Bituminous Coal,Steinkohle,Fossil Fuels,Fossile Energieträger,Coal,Kohle
+LIG,Lignite Coal,Braunkohle,Fossil Fuels,Fossile Energieträger,Coal,Kohle
+RC,Refined Coal,Aufbereitete Kohle,Fossil Fuels,Fossile Energieträger,Coal,Kohle
+SGC,Coal-Derived Synthesis Gas,Aus Kohle gewonnenes Synthesegas,Fossil Fuels,Fossile Energieträger,Coal,Kohle
+SUB,Subbituminous Coal,Subbituminöse Kohle,Fossil Fuels,Fossile Energieträger,Coal,Kohle
+WC,Waste/Other Coal,Kohleabfälle / sonstige Kohle,Fossil Fuels,Fossile Energieträger,Coal,Kohle
+DFO,Distillate Fuel Oil (including diesel),Destillat-Heizöl (einschließlich Diesel),Fossil Fuels,Fossile Energieträger,Petroleum Products,Erdölprodukte
+JF,Jet Fuel,Flugzeugtreibstoff,Fossil Fuels,Fossile Energieträger,Petroleum Products,Erdölprodukte
+KER,Kerosene,Kerosin,Fossil Fuels,Fossile Energieträger,Petroleum Products,Erdölprodukte
+PC,Petroleum Coke,Petrolkoks,Fossil Fuels,Fossile Energieträger,Petroleum Products,Erdölprodukte
+PG,"Propane, gaseous",Propan (gasförmig),Fossil Fuels,Fossile Energieträger,Petroleum Products,Erdölprodukte
+RFO,Residual Fuel Oil,Schweres Rückstandsöl,Fossil Fuels,Fossile Energieträger,Petroleum Products,Erdölprodukte
+SGP,Petroleum Coke Derived Synthesis Gas,Synthesegas aus Petrolkoks,Fossil Fuels,Fossile Energieträger,Petroleum Products,Erdölprodukte
+WO,Waste/Other Oil,Altöl / sonstige Öle,Fossil Fuels,Fossile Energieträger,Petroleum Products,Erdölprodukte
+BFG,Blast Furnace Gas,Hochofengas,Fossil Fuels,Fossile Energieträger,Natural Gas and Other Fossil Gas,Erdgas und andere fossile Gase
+NG,Natural Gas,Erdgas,Fossil Fuels,Fossile Energieträger,Natural Gas and Other Fossil Gas,Erdgas und andere fossile Gase
+OG,Other Gas,Sonstige Gase,Fossil Fuels,Fossile Energieträger,Natural Gas and Other Fossil Gas,Erdgas und andere fossile Gase
+AB,Agricultural By-products,Landwirtschaftliche Nebenprodukte,Renewable Fuels,Erneuerbare Energieträger,Solid Renewable Fuels,Feste erneuerbare Energieträger
+MSW,Municipal Solid Waste,Kommunale Siedlungsabfälle,Renewable Fuels,Erneuerbare Energieträger,Solid Renewable Fuels,Feste erneuerbare Energieträger
+OBS,Other Biomass Solids,Sonstige feste Biomasse,Renewable Fuels,Erneuerbare Energieträger,Solid Renewable Fuels,Feste erneuerbare Energieträger
+WDS,Wood/Wood Waste Solids,Holz und feste Holzabfälle,Renewable Fuels,Erneuerbare Energieträger,Solid Renewable Fuels,Feste erneuerbare Energieträger
+BLQ,Black Liquor,Schwarzlauge aus der Zellstoffherstellung,Renewable Fuels,Erneuerbare Energieträger,Liquid Renewable (Biomass) Fuels,Flüssige erneuerbare (biogene) Energieträger
+OBL,Other Biomass Liquids,Sonstige flüssige Biomasse,Renewable Fuels,Erneuerbare Energieträger,Liquid Renewable (Biomass) Fuels,Flüssige erneuerbare (biogene) Energieträger
+SLW,Sludge Waste,Klärschlamm,Renewable Fuels,Erneuerbare Energieträger,Liquid Renewable (Biomass) Fuels,Flüssige erneuerbare (biogene) Energieträger
+WDL,Wood Waste Liquids,Flüssige Holzabfälle,Renewable Fuels,Erneuerbare Energieträger,Liquid Renewable (Biomass) Fuels,Flüssige erneuerbare (biogene) Energieträger
+LFG,Landfill Gas,Deponiegas,Renewable Fuels,Erneuerbare Energieträger,Gaseous Renewable (Biomass) Fuels,Gasförmige erneuerbare (biogene) Energieträger
+OBG,Other Biomass Gas,Sonstige Biomassegase,Renewable Fuels,Erneuerbare Energieträger,Gaseous Renewable (Biomass) Fuels,Gasförmige erneuerbare (biogene) Energieträger
+GEO,Geothermal,Geothermie / Erdwärme,Renewable Fuels,Erneuerbare Energieträger,All Other Renewable Fuels,Alle sonstigen erneuerbaren Energieträger
+SUN,Solar,Solarenergie,Renewable Fuels,Erneuerbare Energieträger,All Other Renewable Fuels,Alle sonstigen erneuerbaren Energieträger
+WAT,Water at a conventional hydroelectric turbine and hydrokinetic technologies,Wasser für konventionelle Wasserkraft und hydrokinetische Technologien,Renewable Fuels,Erneuerbare Energieträger,All Other Renewable Fuels,Alle sonstigen erneuerbaren Energieträger
+WND,Wind,Windenergie,Renewable Fuels,Erneuerbare Energieträger,All Other Renewable Fuels,Alle sonstigen erneuerbaren Energieträger
+H2,Hydrogen,Wasserstoff,All Other Fuels,Alle sonstigen Energieträger,All Other Fuels,Alle sonstigen Energieträger
+MWH,Electricity used for energy storage,Elektrizität zur Energiespeicherung,All Other Fuels,Alle sonstigen Energieträger,All Other Fuels,Alle sonstigen Energieträger
+NUC,"Nuclear Uranium, Plutonium, Thorium","Kernbrennstoffe: Uran, Plutonium und Thorium",All Other Fuels,Alle sonstigen Energieträger,All Other Fuels,Alle sonstigen Energieträger
+PUR,Purchased Steam,Zugekaufter Dampf,All Other Fuels,Alle sonstigen Energieträger,All Other Fuels,Alle sonstigen Energieträger
+TDF,Tire-derived Fuels,Brennstoffe aus Altreifen,All Other Fuels,Alle sonstigen Energieträger,All Other Fuels,Alle sonstigen Energieträger
+WAT,Pumping energy for reversible (pumped storage) hydroelectric turbine,Pumpenergie für reversible Wasserturbinen (Pumpspeicherkraftwerke),All Other Fuels,Alle sonstigen Energieträger,All Other Fuels,Alle sonstigen Energieträger
+WH,Waste heat not directly attributed to a fuel source,Abwärme ohne direkte Zuordnung zu einem Energieträger,All Other Fuels,Alle sonstigen Energieträger,All Other Fuels,Alle sonstigen Energieträger
+OTH,Other,Sonstige,All Other Fuels,Alle sonstigen Energieträger,All Other Fuels,Alle sonstigen Energieträger
