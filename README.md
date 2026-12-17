@@ -96,11 +96,11 @@ Ergänzend werden Seed-Tabellen für Energieträger, Anlagentechnologien und US-
 
 <img width="1183" height="381" alt="image" src="https://github.com/user-attachments/assets/d21ef39d-5ae7-44a4-a470-aa1f89d32397" />
 
-## Installierte Erzeugungleistung nach Bundesstaaten und Technologien
+### Installierte Erzeugungsleistung nach Bundesstaaten und Technologien
 
 <img width="1350" height="371" alt="image" src="https://github.com/user-attachments/assets/1dfd74ef-df61-43f4-a06e-d3a427ff1107" />
 
-## Technologien nach höchster installierter Leistung
+### Technologien nach höchster installierter Leistung
 
 <img width="1418" height="365" alt="image" src="https://github.com/user-attachments/assets/243b7f26-7423-415c-9018-96fddfee3e1f" />
 
