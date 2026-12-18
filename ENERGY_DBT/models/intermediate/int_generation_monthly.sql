@@ -44,3 +44,5 @@ UNPIVOT (
         NETGEN_DEC
     )
 )
+
+-- aus den Spalten einzelne Zeilen machen, um später besser analysieren zu können

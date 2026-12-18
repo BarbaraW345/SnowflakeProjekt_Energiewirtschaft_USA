@@ -17,3 +17,6 @@ GROUP BY
     STATE,
     TECHNOLOGY,
     ENERGY_SOURCE_1
+
+
+-- Gruppierung nach State und Technologie

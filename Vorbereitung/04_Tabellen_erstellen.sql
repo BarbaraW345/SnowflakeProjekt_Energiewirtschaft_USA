@@ -16,7 +16,7 @@ FROM TABLE(
         FILE_FORMAT => 'ENERGY.RAW.FF_ENERGY_HEADER'
     )
 );
--- es sind insgesamt 42 Tabellen, das ist zu viel, wir müssen reduzieren
+-- es sind insgesamt 42 Spalten, das ist zu viel, wir müssen reduzieren
 -- daher brauchen wir die Spaltenreihenfolge
 
 SELECT
@@ -87,7 +87,7 @@ FROM ENERGY.RAW.EIA860_PLANT
 LIMIT 10;
 
 ------------------------------------------------------------
--- Tabelle 3 EIA860_GENERATOR (Welche Leistung und Technologien haben die Generatoren)
+-- Tabelle 3 EIA860_GENERATOR (Welche Leistung und Technologien haben die Generatoren?)
 ------------------------------------------------------------
 SELECT
     ORDER_ID,
